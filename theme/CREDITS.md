@@ -6,7 +6,7 @@
 | :--- | :--- | :--- |
 | `manifest.json`, `tokens.json` (L1–L5 palette, syntax, diff, markdown, agent, UI, typography & overrides) | Original work by zzstar101 | MIT |
 | `shaders/live.glsl`, `shaders/live.hlsl` (parameterized winter snowfall, smartphone warm glow, starry window bokeh twinkle & cyan-gold eye-glint shaders) | Original work by zzstar101 | MIT |
-| `assets/logo.txt` (TrueColor ANSI half-block chibi Hitori Gotoh blanket & twin hair-cube badge) | Original work by zzstar101 | MIT |
+| `assets/logo.txt` (TrueColor ANSI half-block Mendako Bocchi dumbo-octopus & twin cyan-yellow hair-cube pixel emblem) | Original work by zzstar101 | MIT |
 | `assets/wallpaper.jpg` (Hitori Gotoh / Bocchi "Warm Winter" artwork sourced from Steam Workshop item `3358641387`, right-anchored to bottom-right with smooth left code-safe fade for non-commercial terminal customization) | Fan tribute visual composition (non-commercial personal/community customization; original *Bocchi the Rock!* character © Aki Hamazi / Houbunsha / Aniplex) | Non-commercial fan use |
 | `previews/preview.png`, `previews/agent.png` (rendered terminal & coding-agent showcase captures) | Original preview compositions by zzstar101 | MIT |
 

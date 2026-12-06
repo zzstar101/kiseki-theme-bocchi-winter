@@ -12,7 +12,7 @@
     "zh": "后藤独 暖冬 · 樱粉毛毯、冬夜窗雪与蓝金星瞳双栖主题",
     "en": "Hitori Gotoh · Cozy winter rose blanket, falling snow & cyan-gold gaze"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "appearance": "dark",
   "category": "universal",
   "tunedFor": ["claude-code", "opencode", "codex", "pi"],
