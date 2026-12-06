@@ -1,0 +1,38 @@
+{
+  "$schema": "https://kisekiterm.dev/schemas/manifest.v1.schema.json",
+  "schemaVersion": 1,
+  "id": "bocchi-winter",
+  "name": "Bocchi Winter",
+  "nameI18n": {
+    "en": "Bocchi Winter",
+    "zh": "波奇酱 · 暖冬"
+  },
+  "subtitle": "后藤独 暖冬 · 樱粉毛毯、冬夜窗雪与蓝金星瞳双栖主题",
+  "subtitleI18n": {
+    "zh": "后藤独 暖冬 · 樱粉毛毯、冬夜窗雪与蓝金星瞳双栖主题",
+    "en": "Hitori Gotoh · Cozy winter rose blanket, falling snow & cyan-gold gaze"
+  },
+  "version": "1.0.0",
+  "appearance": "dark",
+  "category": "universal",
+  "tunedFor": ["claude-code", "opencode", "codex", "pi"],
+  "pairedTheme": null,
+  "tags": ["anime", "bocchi", "pink", "winter", "dark", "live-shader", "coding-agent"],
+  "authors": [
+    { "name": "zzstar101", "url": "https://github.com/zzstar101" }
+  ],
+  "license": "MIT",
+  "creditsFile": "CREDITS.md",
+  "layers": ["palette", "syntax", "ui", "markdown", "agent", "atmosphere", "typography", "overrides"],
+  "minEngineVersion": "2.0.0",
+  "preview": "previews/preview.png",
+  "previews": {
+    "terminal": "previews/preview.png",
+    "agent": "previews/agent.png"
+  },
+  "provenance": {
+    "wallpaperOrigin": "licensed",
+    "shaderOrigin": "original",
+    "sourceRepo": "https://github.com/zzstar101/kiseki-theme-bocchi-winter"
+  }
+}
